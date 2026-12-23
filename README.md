@@ -1,2 +1,2 @@
-# SEERGAMES_WEB
-SEERGAMES_WEB
+# Seer Games
+Static website for games.i4seer.com. Serve the folder root (python -m http.server 8000). Deploy to static hosting and configure DNS separately. Each game has its own directory and theme; add a card on the home page for future games. Shared family navigation copied from Let It In with Games added; add the Games link to the master i4Seer and other sites separately. Artwork is derived from Hollowseam-Complete.zip, optimized for web. No full game PDF or unconfirmed purchase links included. Frostgate examples follow the published guided play; Cinderhollow and Rustwater examples are newly calculated single turns.
