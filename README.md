@@ -97,3 +97,6 @@ Victory Planner offers ledger, combat history, room defenses and winter review d
 ### New Winter dialog
 - Redesigned replay and scenario selection as separate responsive cards, with a parchment selector and dynamic launch label. Existing confirmation and reset logic retained.
 - Shared selector styling applies to the automated companion and its popups. Native option menus may vary by browser.
+
+### Digital rulebook redesign
+Reformatted the existing complete playing reference into navigable sections, integrated numbered headings, natural paragraphs and suit cards. Gameplay source unchanged.
